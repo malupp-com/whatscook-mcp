@@ -1,0 +1,8 @@
+{
+  "name": "whatscook",
+  "version": "1.0.0",
+  "description": "Plan meals from your own saved recipes and keep your household shopping list up to date.",
+  "mcpServers": {
+    "whatscook": { "httpUrl": "https://mcp.whatscook.app" }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.whatscook/whatscook",
+  "title": "WhatsCook",
+  "description": "Plan meals from your own saved recipes and keep your household shopping list up to date.",
+  "version": "1.3.0",
+  "websiteUrl": "https://whatscook.app/ai-meal-planner",
+  "icons": [{ "src": "https://whatscook.app/assets/logo.png", "mimeType": "image/png", "sizes": ["1024x1024"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://mcp.whatscook.app" }]
+}

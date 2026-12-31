@@ -1,0 +1,16 @@
+{
+  "name": "whatscook",
+  "version": "1.0.0",
+  "description": "Plan meals from your own saved recipes and keep your household shopping list up to date.",
+  "author": {
+    "name": "WhatsCook"
+  },
+  "homepage": "https://whatscook.app/ai-meal-planner",
+  "license": "MIT",
+  "keywords": [
+    "recipes",
+    "meal-planning",
+    "shopping-list",
+    "cooking"
+  ]
+}

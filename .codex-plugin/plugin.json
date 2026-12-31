@@ -1,0 +1,34 @@
+{
+  "name": "whatscook",
+  "version": "1.0.0",
+  "description": "Plan meals from your own saved recipes and keep your household shopping list up to date.",
+  "author": {
+    "name": "WhatsCook"
+  },
+  "homepage": "https://whatscook.app/ai-meal-planner",
+  "license": "MIT",
+  "keywords": [
+    "recipes",
+    "meal-planning",
+    "shopping-list",
+    "cooking"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "WhatsCook",
+    "shortDescription": "Meals from your own recipes",
+    "longDescription": "Connect a WhatsCook account to search saved recipes, plan meals for the days you choose, save new recipes and manage the household shopping list. Reading and changing are separate permissions chosen at sign-in. Deleting always needs a separate confirmation.",
+    "developerName": "WhatsCook",
+    "category": "Productivity",
+    "websiteURL": "https://whatscook.app",
+    "privacyPolicyURL": "https://whatscook.app/privacy",
+    "termsOfServiceURL": "https://whatscook.app/terms",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "Plan four dinners this week from my saved recipes",
+      "Save this curry recipe for four people",
+      "Add coffee and dish soap to the shopping list"
+    ]
+  }
+}

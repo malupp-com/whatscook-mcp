@@ -1,6 +1,8 @@
 <img src="assets/logo.png" alt="WhatsCook" width="96">
 
 # WhatsCook MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-malupp-com-whatscook-mcp-da57acf3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-malupp-com-whatscook-mcp-da57acf3)
+
 
 Connect an AI assistant to [WhatsCook](https://whatscook.app), the recipe and meal planning app for iOS, Android and the web. The assistant plans meals from the recipes you saved, and the ingredients land on your household shopping list.
 
